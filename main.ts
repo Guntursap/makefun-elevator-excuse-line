@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line: string =
-  "I stopped between 2 and 3 because the man who jabs my Close Door button 20 times a ride owes me patience, and I'm collecting it in awkward silence.";
+  "I stopped between 2 and 3 because the man who held my doors for three minutes for a coffee he hadn't ordered is getting his delay back with interest.";
 
 if (line.includes("\n") || line.includes("\r")) {
   throw new Error("Entry must be exactly one line.");
